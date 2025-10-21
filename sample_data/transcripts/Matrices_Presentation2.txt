@@ -1,0 +1,91 @@
+**Slide 1**
+Title: Introduction to Matrix Notation
+Subtitle: Defining Key Concepts
+Points:
+- Definition of a matrix
+- Explanation of matrix notation
+- Importance of coefficients vs. variables
+- Usage of augmented matrix notation
+
+---
+
+**Slide 2**
+Title: Constructing a Coefficient Matrix
+Subtitle: Basic Examples
+Points:
+- Example of constructing a simple coefficient matrix
+- Highlighting rows corresponding to each variable
+- Illustrating how to handle missing variables
+
+---
+
+**Slide 3**
+Title: Creating Augmented Matrices
+Subtitle: Practical Application
+Points:
+- Steps to convert non-standardized equations into standard form
+- How to handle additional operations like adding/subtracting constants
+- Demonstration with example problem
+
+---
+
+**Slide 4**
+Title: Matrix Dimensions
+Subtitle: Understanding Dimensions
+Points:
+- Explanation of M by N coefficient matrices
+- Example problems involving larger/more complex matrices
+
+---
+
+**Slide 5**
+Title: Practice Problems
+Subtitle: Additional Exercises
+Points:
+- Provide exercises for students to solve
+- Include step-by-step solutions for verification
+
+---
+
+**Slide 6**
+Title: Matrix Operations
+Subtitle: Further Exploration
+Points:
+- Brief introduction to basic operations (addition, multiplication)
+- Real-world applications of matrix operations
+
+---
+
+**Slide 7**
+Title: Conclusion Recap
+Subtitle: Summarize Key Points
+Points:
+- Quick recap of key concepts covered
+- Encourage further study/exercises
+
+---
+
+**Slide 8**
+Title: Support Us!
+Subtitle: Supporting Content Creation
+Points:
+- Mention support options for Patreon subscribers
+- Encourage feedback through email
+
+---
+
+**Slide 9**
+Title: Questions & Answers
+Subtitle: Engagement
+Points:
+- Open floor for questions
+- Encourage interaction and discussion
+
+---
+
+**Slide 10**
+Title: Thank You
+Subtitle: Closing Note
+Points:
+- Express gratitude for attention
+- Reminder about future content availability

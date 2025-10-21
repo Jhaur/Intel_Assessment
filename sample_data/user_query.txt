@@ -1,0 +1,24 @@
+TRANSCRIBE Task:
+"Transcribe this lecture video"
+"Can you create a transcript of the video?"
+"Show me the full transcript"
+
+SLIDES Task (Presentation Generation)
+"Create a presentation from this lecture"
+"Generate PowerPoint slides from the video"
+"Convert this video into a presentation"
+
+DETECT Task (Object Detection) -> OPTIONAL to test cause when images/video is uploaded, it will runs and provide the detected objects
+"What objects are shown in this video?"
+"Detect educational content in this image"
+"Show me all objects detected in the video"
+
+ANALYZE Task (Visual Content Analysis) -> this need install ollama and pull qwen2.5vl:3b model to run in the system
+"Describe what's in this image"
+"Explain the graphs shown in the video"
+"What does this diagram represent?"
+
+HISTORY Task (Chat History and Summary)
+"What did we discuss earlier?"
+"Summarize our previous conversation"
+"Show the history of our discussion"

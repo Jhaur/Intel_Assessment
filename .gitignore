@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Cache and temp files
+cache/
+temp/
+*.temp
+*.tmp
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# Local development
+*.env
+*.local
+*.log
+
+# Large model files (they should be downloaded separately)
+models/yolov8m/best.pt
+models/Qwen2.5-1.5B-ov/
+models/T5-Base-1B/
+models/openvino-ppocrv3/
+
+# Cache directories
+cache/detected_frames/
+cache/images/
+cache/slides/
+cache/temp/
+cache/transcripts/
+cache/videos/

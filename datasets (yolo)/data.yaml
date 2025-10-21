@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Chart', 'Diagram', 'Equation', 'Graph', 'None', 'Table']
+
+roboflow:
+  workspace: data-annotation-ajpcy
+  project: annotation-6by8h
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/data-annotation-ajpcy/annotation-6by8h/dataset/1

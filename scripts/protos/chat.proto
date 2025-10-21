@@ -1,0 +1,49 @@
+syntax = "proto3";
+
+package chat;
+
+service ChatService {
+    rpc SendMessage (ChatMessage) returns (ChatResponse) {}
+    rpc UploadFile (stream FileUpload) returns (FileResponse) {}
+    rpc StartSession (SessionRequest) returns (SessionResponse) {}
+}
+
+message ChatMessage {
+    string text = 1;
+    string session_id = 2;
+}
+
+message ChatResponse {
+    string text = 1;
+    bool success = 2;
+    string error_message = 3;
+}
+
+message FileUpload {
+    oneof data {
+        FileInfo info = 1;
+        bytes chunk = 2;
+    }
+    string session_id = 3;
+}
+
+message FileInfo {
+    string filename = 1;
+    string content_type = 2;
+}
+
+message FileResponse {
+    bool success = 1;
+    string message = 2;
+    string file_id = 3;
+}
+
+message SessionRequest {
+    string client_id = 1;
+}
+
+message SessionResponse {
+    string session_id = 1;
+    bool success = 2;
+    string message = 3;
+}
